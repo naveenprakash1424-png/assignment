@@ -34,9 +34,3 @@ http://127.0.0.1:5000
 /new_user – Add new user  
 /users/<id> – View specific user  
 
-## Git Workflow
-
-- Created branch `assignment`
-- Implemented features
-- Pushed to GitHub
-- Created Pull Request to main branch
